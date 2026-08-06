@@ -2,8 +2,8 @@ package pkg;
 
 public class Handler {
 
-    public int handle(int count) {
-        int total = count + 1;
+    public int handle(int amount) {
+        int total = amount + 1;
         return total;
     }
 }
